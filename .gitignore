@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+veri_calce/
+sekiller/
+figures_ep/
+figures_r1/
+*.pkl
